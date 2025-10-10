@@ -1,5 +1,5 @@
 =Présentation général=
-[[Fichier:Nom_du_fichier.extension|Logo du CROUS|300px]]
+[[Fichier:Logo_Crous.svg|Logo du CROUS|300px]]
 Le '''CNOUS''' (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) et le '''CROUS''' (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire) sont des administrations publique dont l'objectif est d'accompagner et aider les étudiant victimes de précarité économique et sociale.<br />
 En particulier, le '''CROUS''' facilite l'accès à des logements, services de restauration, moyens de transport et à l'éducation en générale.
 ==Historique==
