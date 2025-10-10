@@ -1,1 +1,4 @@
-ec
+# Présentation général
+## Historique
+Les premières résidences universitaires sont fondées après la fin de la **première guerre mondiale**, par l'**UNGAEF**, un syndicat étudiant de gauche fondé en **1907**. Ce n'est qu'après la **seconde guerre mondiale** que la question du statut de l’organisation est évoqué : une association, un établissent publique, etc... L'organisation devra gérer les **résidences universitaires**, les **restaurants universitaires** et les **bourses d'études**.
+En 1955, le CNOUS (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) est constitué. Ces centre sont répartie en plusieurs CROUS (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire).
