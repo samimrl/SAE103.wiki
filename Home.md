@@ -1,2 +1,1 @@
-Welcome to the SAE103 wiki!
-ioehfohznzjodj
+# Welcome to the SAE103 wiki!
