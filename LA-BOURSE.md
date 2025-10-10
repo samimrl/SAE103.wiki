@@ -1,5 +1,5 @@
 ### Les délais en général
-
+### Le parcours du combattant
 Un vrai mensonge: *"Les personnels des Crous sont pleinement mobilisés pour permettre aux étudiants de recevoir leur bourse"*
 L’horaire de fermeture de l'aide par téléphone ferme a 17h donc tout le monde est toujours en cours, impossible de les appelés. De plus si par chance vous arriver a appeler avant 17h trop tard ils sont déjà partis depuis 30 minutes. 
 
@@ -7,6 +7,7 @@ Une bourse d'études est une attribution d'argent à un [étudiant](https://fr.w
 
 Les échelons, plus vous êtes gradés plus vous gagnes 
 ![Tableau des échelons](https://storage.googleapis.com/wizbii-files/d540db0a-2334-4c92-9fad-4748faf201f1.png)
+![Louis le Grand](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/BIS_00_00484_P025_0001.jpg/500px-BIS_00_00484_P025_0001.jpg)
 
 
 
