@@ -11,3 +11,4 @@ Dans les années 1950-1960 la forte hausse du nombre d'étudiants provoque une p
 * Peu d'espaces collectifs
 
 exemple : résidence Jean Zay à Antony 
+![alt](https://www.paulbert-serpette.com/catalogue/categories/mobilier/bureaux-secretaires-ecritoires/bureau-de-robert-charroy-pour-mobilor-cite-universitaire-jean-zay-d-antony-chene-ca-1955)
