@@ -1,1 +1,1 @@
-     
+### Les logements crous sont utiles pour les étudiants en précarité et ceux qui doivent enménager loins de leur parent. Surtout quand les prix de loyer dans la ville d'étude sont exorbitant.
