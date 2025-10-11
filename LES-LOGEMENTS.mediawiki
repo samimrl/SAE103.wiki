@@ -6,12 +6,28 @@ Les premières residences étudiantes n'était pas des logements crous, ils ont 
 Dans les années 1950-1960 la forte hausse du nombre d'étudiants provoque une pénurie de logement. Les CROUS crées en 1955 deviennent les principaux gestionnaires de logement étudiants.
 
 === Caractéristique des logements CROUS des années 1950: ===
-* Surface : 10m^2
+* Surface : 10m²
 * Confort : sanitaire et cuisine partagés, peu d'isolation 
 * Peu d'espaces collectifs
 
 exemple : résidence Jean Zay à Antony 
 
 [[https://a.1stdibscdn.com/pair-of-raoul-guys-antony-chairs-designed-for-cite-university-paris-1954-for-sale-picture-2/f_9301/f_244671821626390467092/guys_anthony_Paris_auto_corrected_master.jpg|thumb|caption|]]
+
+Après 1968, la mixité se généralise dans les cités U. A la fin des années 1990, un plan de réhabilitation est lancé et une norme officielle de logement est crée en 2003.
+
+===Evolution des logement étudiant ===
+{| class="wikitable"
+! Période !! Type de logement !! Prix moyen !! % d'étudiants loger par le crous
+|-
+| 1950-1960 || Chambre de 10m²|| Ligne 1C
+|-
+| 1980 || Ligne 2B || Ligne 2C
+|-
+| 1990
+|-
+|2019-2021 ||
+|}
+
 
 
