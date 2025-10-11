@@ -18,15 +18,15 @@ Après 1968, la mixité se généralise dans les cités U. A la fin des années 
 
 ===Evolution des logement étudiant ===
 {| class="wikitable"
-! Période !! Type de logement !! Prix moyen !! % d'étudiants loger par le crous
+! Période !! Type de logement !! Prix moyen 
 |-
-| 1950-1960 || Chambre de 10m²|| Ligne 1C
+| 1950-1960 || Chambre de 10m²|| - 
 |-
-| 1980 || Ligne 2B || Ligne 2C
+| 1980 || Studio HLM || jusqu'à 300€ 
 |-
-| 1990
+| 1990 || Parc crous dégradé, plan de réhabilitation || ~120€ 
 |-
-|2019-2021 ||
+|2019-2021 || légère hausse du nombre de logement || 120-500€ 
 |}
 
 
