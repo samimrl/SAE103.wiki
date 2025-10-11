@@ -1,10 +1,22 @@
 =Présentation général=
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Logo_Crous.svg/300px-Logo_Crous.svg.png|Logo du CROUS]]<br />
-Le '''CNOUS''' (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) et le '''CROUS''' (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire) sont des administrations publique dont l'objectif est d'accompagner et aider les étudiant victimes de précarité économique et sociale.<br />
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Logo_Crous.svg/300px-Logo_Crous.svg.png|Logo du CROUS]]<br/>
+Le '''CNOUS''' (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) et le '''CROUS''' (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire) sont des administrations publique dont l'objectif est d'accompagner et aider les étudiant victimes de précarité économique et sociale.<br/>
 En particulier, le '''CROUS''' facilite l'accès à des logements, services de restauration, moyens de transport et à l'éducation en générale.
 ==Historique==
-Les premières résidences universitaires sont fondées après la fin de la Première Guerre mondiale, par l''''UNGAEF''', un syndicat étudiant de gauche fondé en '''1907'''. Ce n'est qu'après la seconde guerre mondiale que la question du statut de l’organisation est évoqué : une association, un établissement publique, etc... L'organisation devra gérer les '''résidences universitaires''', les '''restaurants universitaires''' et les '''bourses d'études'''.<br />
-En '''1955''', le '''CNOUS''' (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) est constitué. Ces centres sont réparties en plusieurs '''CROUS''' (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire).<br />
-Avec la démocratisation des études post-bac, les logements du '''CROUS''' sont de plus en plus nombreux, jusqu'à atteindre les '''170 000''' logements en '''2016'''.<br />
-Depuis '''2019''', le paiement en espèces, dans les '''cafétérias''' et '''restaurants universitaires''', n'est plus autorisé. Il est remplacé par la mise en place de la plateforme '''Izly''' qui permet d'effectuer des paiements via une application contenant un solde rechargeable.<br />
-==
+Les premières résidences universitaires sont fondées après la fin de la Première Guerre mondiale, par l''''UNGAEF''', un syndicat étudiant de gauche fondé en '''1907'''. Ce n'est qu'après la seconde guerre mondiale que la question du statut de l’organisation est évoqué : une association, un établissement publique, etc... L'organisation devra gérer les '''résidences universitaires''', les '''restaurants universitaires''' et les '''bourses d'études'''.<br/>
+En '''1955''', le '''CNOUS''' (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) est constitué. Ces centres sont réparties en plusieurs '''CROUS''' (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire).<br/>
+Avec la démocratisation des études post-bac, les logements du '''CROUS''' sont de plus en plus nombreux, jusqu'à atteindre les '''170 000''' logements en '''2016'''.<br/>
+Depuis '''2019''', le paiement en espèces, dans les '''cafétérias''' et '''restaurants universitaires''', n'est plus autorisé. Il est remplacé par la mise en place de la plateforme '''Izly''' qui permet d'effectuer des paiements via une application contenant un solde rechargeable.<br/>
+==Organisation==
+Le CROUS est composé de vingt-quatre à vingt-sept membres, dont six représentants de l'État et sept représentants des étudiants. Il est présidé par le recteur de région académique, chancelier des universités. <br/>
+Parmi le '''conseil d'administration''', on trouve :
+* un directeur
+* un gestionnaire principal (secrétaire général, directeur adjoint)
+* un agent comptable
+* des chefs de service :
+** service ''social''
+** service ''communication et culture''
+** service ''vie de l'étudiant''
+** service ''ressources humaines''
+** service ''marchés public''
+** service ''contrôle de gestion''
