@@ -1,0 +1,9 @@
+==Le Dossier Social Étudiant (DSE)==
+Les étapes pour constituer le dossier social étudiant (DSE) :
+# Vérifier l'éligibilité sur le site du CROUS<ref>https://simulateur.lescrous.fr</ref>.
+# Créer ou mettre à jour le compte "meservices"<ref>messervices.etudiant.gouv.fr</ref> du gouvernement.
+# Saisir le dossier social étudiant (DSE).
+# Rassembler et ajouter toutes les pièces justificatives.
+# Envoyer les pièces réglementaires, si nécessaire. Puis compter entre 1 mois et 3 mois pour le traitement de du dossier initial.
+# Une fois reçu par mail, remettre la notification conditionnelle à l'établissement d'inscription.
+# Dès la réception par le Crous de l'inscription effectué par l'établissement, le paiement de la bourse s'effectuera.
