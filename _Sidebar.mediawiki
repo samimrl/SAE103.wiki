@@ -3,8 +3,11 @@
   <li><a href="https://github.com/samimrl/SAE103/wiki/PRESENTATION-GENERALE">Présentation Générale</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE">La Bourse</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/LES-LOGEMENTS">Les Logements</a></li>
-  <li><a href="https://github.com/samimrl/SAE103/wiki/REPAS-AU-CROUS">Les Restaurants Universitaires</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/REPAS-AU-CROUS">Repas au Crous</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/biblioth%C3%A8que-universitaire">La Bibliothèque Universitaire</a></li>
-  <li><a href="https://github.com/samimrl/SAE103/wiki/Contact">Contact</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/Outils-num%C3%A9rique">Outils numériques</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/Vie-%C3%A9tudiante">La Vie étudiante</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/Le-Crous">Le Crous</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/Contact">Contact</a></li> 
 </ul>
 </div>
