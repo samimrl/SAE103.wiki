@@ -6,12 +6,12 @@ En particulier, le '''CROUS''' facilite l'accès à des logements, services de r
 ==Historique==
 Les premières résidences universitaires sont fondées après la fin de la Première Guerre mondiale, par l''''UNGAEF''', un syndicat étudiant de gauche fondé en '''1907'''. Ce n'est qu'après la seconde guerre mondiale que la question du statut de l’organisation est évoqué : une association, un établissement publique, etc... L'organisation devra gérer les '''résidences universitaires''', les '''restaurants universitaires''' et les '''bourses d'études'''.<br/>
 En '''1955''', le '''CNOUS''' (Centre National d’œuvre en faveur de la jeunesse scolaire et universitaire) est constitué. Ces centres sont réparties en plusieurs '''CROUS''' (Centres Régional d'œuvre en faveur de la jeunesse scolaire et universitaire).<br/>
-Avec la démocratisation des études post-bac, les logements du '''CROUS''' sont de plus en plus nombreux, jusqu'à atteindre les '''170 000''' logements en '''2016'''<ref>https://www.etudiant.gouv.fr/fr/resultats-de-l-enquete-restauration-logement-des-crous-1102</ref>.<br/>
-Depuis '''2019''', le paiement en espèces, dans les '''cafétérias''' et '''restaurants universitaires''', n'est plus autorisé. Il est remplacé par la mise en place de la plateforme '''Izly''' qui permet d'effectuer des paiements via une application contenant un solde rechargeable<ref>https://www.ladepeche.fr/2019/03/30/fini-le-reglement-en-especes-au-crous-a-partir-de-lundi,8100527.php</ref>.<br/>
+Avec la démocratisation des études post-bac, les logements du '''CROUS''' sont de plus en plus nombreux, jusqu'à atteindre les '''170 000''' logements en '''2016'''.<br/>
+Depuis '''2019''', le paiement en espèces, dans les '''cafétérias''' et '''restaurants universitaires''', n'est plus autorisé. Il est remplacé par la mise en place de la plateforme '''Izly''' qui permet d'effectuer des paiements via une application contenant un solde rechargeable.<br/>
 
 ==Organisation==
 Le CROUS est composé de vingt-quatre à vingt-sept membres, dont six représentants de l'État et sept représentants des étudiants. Il est présidé par le recteur de région académique, chancelier des universités. <br/>
-Parmi le '''conseil d'administration'''<ref>https://www.crous-paris.fr/le-crous/ca/</ref>, on trouve :
+Parmi le '''conseil d'administration''', on trouve :
 * un directeur
 * un gestionnaire principal (secrétaire général, directeur adjoint)
 * un agent comptable
@@ -24,7 +24,7 @@ Parmi le '''conseil d'administration'''<ref>https://www.crous-paris.fr/le-crous/
 ** service ''contrôle de gestion''
 
 ==Les établissements==
-La liste de tous les établissement du CROUS<ref>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031644405</ref><ref>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037534429</ref><ref>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037534452</ref> :
+La liste de tous les établissement du CROUS :
 * Crous d'Aix–Marseille Avignon
 * Crous d'Amiens Picardie
 * Crous des Antilles Guyane
