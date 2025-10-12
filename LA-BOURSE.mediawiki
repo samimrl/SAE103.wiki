@@ -1,3 +1,31 @@
+== 📖 Table des matières ==
+
+<table style="border:2px solid #e60028;border-collapse:collapse;
+width:80%;margin:auto;background:#fffafc;">
+<tr>
+  <th style="background:#e60028;color:white;padding:8px;text-align:left;">
+    Table of Contents
+  </th>
+</tr>
+<tr>
+  <td style="padding:10px;">
+    <ul>
+      <li><a href="#presentation">Présentation générale</a>
+        <ul>
+          <li><a href="#historique">Historique</a></li>
+          <li><a href="#organisation">Organisation</a></li>
+          <li><a href="#etablissements">Les établissements</a></li>
+        </ul>
+      </li>
+      <li><a href="#bourses">Bourses et aides</a></li>
+      <li><a href="#logement">Logement</a></li>
+      <li><a href="#resto">Restaurants universitaires</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </td>
+</tr>
+</table>
+
 =Les délais en général=
 # Le parcours du combattant
 Un vrai mensonge: *"Les personnels des Crous sont pleinement mobilisés pour permettre aux étudiants de recevoir leur bourse"*
