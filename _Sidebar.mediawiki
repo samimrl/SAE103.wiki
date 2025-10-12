@@ -6,4 +6,4 @@
   <li><a href="#ru">Les Restaurants Universitaires</a></li>
   <li><a href="#contact">Contact</a></li>
 </ul>
-</div>ENTS)
+</div>
