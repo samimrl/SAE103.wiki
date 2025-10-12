@@ -27,8 +27,7 @@ Vous pouvez contacter le CROUS pour :
 | Nouvelle-Aquitaine || Bordeaux || 05 56 90 52 00 || contact@crous-bordeaux.fr
 |-
 | Occitanie || Toulouse || 05 61 42 83 00 || contact@crous-toulouse.fr
-|}
-*Remarque : pour les autres régions, consultez le site officiel du CROUS.*  
+|} 
 
 == Horaires ==
 * Bureaux administratifs : du lundi au vendredi, de 9h à 17h  
