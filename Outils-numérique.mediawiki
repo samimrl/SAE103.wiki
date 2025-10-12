@@ -1,5 +1,5 @@
 ==Le Dossier Social Étudiant (DSE)==
-Les étapes pour constituer le dossier social étudiant (DSE) :
+Les étapes pour constituer le dossier social étudiant (DSE)<ref>https://www.lescrous.fr/nos-services/une-offre-de-services-riche-et-de-qualite-pour-tous-les-etudiants/culture-actions-le-dispositif-de-soutien-aux-initiatives-etudiantes-des-crous/</ref> :
 # Vérifier l'éligibilité sur le site du CROUS<ref>https://simulateur.lescrous.fr</ref>.
 # Créer ou mettre à jour le compte "meservices"<ref>messervices.etudiant.gouv.fr</ref> du gouvernement.
 # Saisir le dossier social étudiant (DSE).
@@ -7,3 +7,11 @@ Les étapes pour constituer le dossier social étudiant (DSE) :
 # Envoyer les pièces réglementaires, si nécessaire. Puis compter entre 1 mois et 3 mois pour le traitement de du dossier initial.
 # Une fois reçu par mail, remettre la notification conditionnelle à l'établissement d'inscription.
 # Dès la réception par le Crous de l'inscription effectué par l'établissement, le paiement de la bourse s'effectuera.
+
+==Izly==
+'''Izly''' est une solution de paiement pour les étudiants, utilisable dans les restaurants universitaires, laveries universitaires ou autres services proposés par le CROUS. Le paiement se fait via l'application ''Izly'' ou via la carte étudiant, reliée au compte ''Izly''. De nombreux moyens de rechargement du solde son mit à disposition des étudiants, parmi lesquels : 
+* Le rechargement par carte bancaire
+* Le rechargement par un tiers (par adresse e-mail)
+* Le rechargement sur campus (en espèce)
+* Le rechargement par virement immédiat sécurisé (à partir de 5€)
+Selon le statut de l'étudiant : boursier ou non, le repas est proposé à 1€ ou à 3€30.
