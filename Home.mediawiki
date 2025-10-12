@@ -10,7 +10,7 @@
 |-
 | Dossier Social || https://dossier-social.etudiant.gouv.fr/bienvenue
 |-
-| 
+| Wikipedia || https://fr.wikipedia.org/wiki/Logement_%C3%A9tudiant_en_France 
 |-
 | 
 |}
