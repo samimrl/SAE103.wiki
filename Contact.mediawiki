@@ -1,22 +1,18 @@
-==Contact CROUS==
+== Contact CROUS ==
 
 == Informations générales ==
 Le CROUS (Centre Régional des Œuvres Universitaires et Scolaires) est l'organisme chargé de gérer les services aux étudiants : bourses, logements, restaurants universitaires, aides sociales, etc.
 
-Vous pouvez contacter le CROUS pour :
-* Informations sur les bourses
-* Demande de logement
-* Restaurants universitaires
-* Aides sociales et conseils pratiques
-
----
+Vous pouvez contacter le CROUS pour :  
+* Informations sur les bourses  
+* Demande de logement  
+* Restaurants universitaires  
+* Aides sociales et conseils pratiques  
 
 == Contacts nationaux ==
-* Site officiel : [https://www.crous.fr www.crous.fr]
-* Téléphone général : 0 891 140 140 (service 0,35 €/min + prix appel)
-* Adresse : 27 rue de la Université, 75007 Paris, France
-
----
+* Site officiel : [https://www.crous.fr www.crous.fr]  
+* Téléphone général : 0 891 140 140 (service 0,35 €/min ; et oui obtenir une bourse a un coût)  
+* Adresse : 27 rue de l'Université, 75007 Paris, France (il existe d'autres locaux situés partout en France)  
 
 == Contacts par région ==
 {| class="wikitable"
@@ -32,25 +28,19 @@ Vous pouvez contacter le CROUS pour :
 |-
 | Occitanie || Toulouse || 05 61 42 83 00 || contact@crous-toulouse.fr
 |}
-*Remarque : Pour les autres régions, consultez le site officiel du CROUS.*
-
----
+*Remarque : pour les autres régions, consultez le site officiel du CROUS.*  
 
 == Horaires ==
-* Bureaux administratifs : du lundi au vendredi, de 9h à 17h
-* Téléphone : du lundi au vendredi, de 9h à 17h
-* Restaurants universitaires : horaires variables selon chaque établissement
-
----
+* Bureaux administratifs : du lundi au vendredi, de 9h à 17h  
+* Téléphone : du lundi au vendredi, de 9h à 17h  
+* Restaurants universitaires : horaires variables selon chaque établissement  
 
 == Liens utiles ==
-* [https://www.messervices.etudiant.gouv.fr Dossier Social Étudiant (DSE)]
-* [https://trouverunlogement.lescrous.fr Logement étudiant]
-* [https://www.crous.fr/restaurants-universitaires Restaurants universitaires]
-
----
+* [https://www.messervices.etudiant.gouv.fr Dossier Social Étudiant (DSE)]  
+* [https://trouverunlogement.lescrous.fr Logement étudiant]  
+* [https://www.crous.fr/restaurants-universitaires Restaurants universitaires]  
 
 == Conseils pratiques ==
-* Préparez vos documents avant de contacter le CROUS (carte d’identité, justificatif de revenus, certificat de scolarité et surtout votre numéro INE sinon aurevoir)
-* Pour le téléphone, appelez de préférence en début de matinée
-* Pour les emails, utilisez toujours votre adresse officielle ou celle fournie dans le dossier étudiant
+* Préparez vos documents avant de contacter le CROUS (carte d’identité, justificatif de revenus, certificat de scolarité et surtout votre numéro INE sinon vous pouvez retourner chez vous)  
+* Pour le téléphone, appelez de préférence en début de matinée quand leur cerveau est encore actif
+* Pour les emails, soyez très patient : si vous n’avez pas de réponse, n’insistez pas trop, sinon il y a peu de chances qu’ils répondent  
