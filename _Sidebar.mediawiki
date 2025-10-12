@@ -1,5 +1,4 @@
 == 📖 Sommaire ==
-<div style="border:2px solid #e60028;padding:10px;border-radius:10px;background:#fff3f3;">
 <ul>
   <li><a href="#presentation">🎓 Présentation</a></li>
   <li><a href="#bourses">💰 Bourses</a></li>
