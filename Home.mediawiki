@@ -26,7 +26,7 @@ Sebri Tasnim
 |-
 | LaDepeche || https://www.ladepeche.fr/2019/03/30/fini-le-reglement-en-especes-au-crous-a-partir-de-lundi,8100527.php
 |-
-| Le Crous || https://www.crous-paris.fr/le-crous/ca/
+| Le Crous || https://www.crous-paris.fr/le-crous/ca/ https://www.lescrous.fr/nos-services/une-offre-de-services-riche-et-de-qualite-pour-tous-les-etudiants/culture-actions-le-dispositif-de-soutien-aux-initiatives-etudiantes-des-crous/ https://simulateur.lescrous.fr https://www.lescrous.fr/rapport/rapport-dactivite-2024/laccompagnement-social-et-financier/
 |-
 | legifrance || https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031644405 https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037534429 https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037534452
 |}
