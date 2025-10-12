@@ -4,7 +4,7 @@
   <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE">La Bourse</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/LES-LOGEMENTS">Les Logements</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/REPAS-AU-CROUS">Les Restaurants Universitaires</a></li>
-  <li><a href="#contact">La Bibliothèque Universitaire</a></li>
-  <li><a href="#contact">Contact</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/biblioth%C3%A8que-universitaire">La Bibliothèque Universitaire</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/Contact">Contact</a></li>
 </ul>
 </div>
