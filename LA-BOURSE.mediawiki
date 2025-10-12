@@ -1,5 +1,3 @@
-== 📖 Table des matières ==
-
 <table style="border:2px solid #e60028;border-collapse:collapse;
 width:80%;margin:auto;background:#fffafc;">
 <tr>
@@ -12,10 +10,6 @@ width:80%;margin:auto;background:#fffafc;">
           <li><a href="#etablissements">Les établissements</a></li>
         </ul>
       </li>
-      <li><a href="#bourses">Bourses et aides</a></li>
-      <li><a href="#logement">Logement</a></li>
-      <li><a href="#resto">Restaurants universitaires</a></li>
-      <li><a href="#contact">Contact</a></li>
     </ul>
   </td>
 </tr>
