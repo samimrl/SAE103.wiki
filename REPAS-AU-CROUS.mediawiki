@@ -3,7 +3,7 @@
 == Informations générales ==
 Les Restaurants Universitaires (RU) sont gérés par le CROUS et offrent aux étudiants des repas à prix abordables.  
 Ils servent des repas complets, équilibrés et adaptés aux étudiants( pour une personne d'un mètre soixante et 50 kilos, sinon vous mourrez de faim.), avec différentes options : végétariennes, sandwiches, plats du jour, etc.
-https://tse1.mm.bing.net/th/id/OIP.7P7smTHbHZmvtiCRHldpNgHaE8?cb=12&pid=Api
+[[https://tse1.mm.bing.net/th/id/OIP.7P7smTHbHZmvtiCRHldpNgHaE8?cb=12&pid=Api/300px-Logo_Crous.svg.png|Logo du CROUS]]<br/>
 
 
 == Tarifs ==
