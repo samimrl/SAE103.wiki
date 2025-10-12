@@ -3,7 +3,7 @@
 == Informations générales ==
 Les Restaurants Universitaires (RU) sont gérés par le CROUS et offrent aux étudiants des repas à prix abordables.  
 Ils servent des repas complets, équilibrés et adaptés aux étudiants( pour une personne d'un mètre soixante et 50 kilos, sinon vous mourrez de faim.), avec différentes options : végétariennes, sandwiches, plats du jour, etc.
-[[https://tse1.mm.bing.net/th/id/OIP.7P7smTHbHZmvtiCRHldpNgHaE8?cb=12&pid=Api/300px-Logo_Crous.svg.png|RU les Fenouillères]]<br/>
+[[https://tse1.mm.bing.net/th/id/OIP.7P7smTHbHZmvtiCRHldpNgHaE8?cb=12&pid=Api/300px-Logo_Crous.svg.png|RU les Fenouillères]]
 
 
 == Tarifs ==
@@ -22,7 +22,13 @@ Ils servent des repas complets, équilibrés et adaptés aux étudiants( pour un
 |-
 | Boisson || 0,80 €
 |}
-'''Remarque : souvent les RU utilisent un système de point comme ça vous ne savais pas combien vous allez payer'''
+'''Remarque : souvent les RU utilisent un système de point comme ça vous ne savais pas combien vous allez payer'''  
+
+---
+
+[[https://www.crous-montpellier.fr/wp-content/uploads/sites/18/2023/03/Page-ecoresponsabilite-SITE-WEB-7.png|200px|Repas]]  
+
+(La publicité est bien faite quand même.)
 
 == Horaires d’ouverture ==
 * Petit-déjeuner : 7h30 – 9h30 (dans certains RU)  
@@ -45,7 +51,7 @@ Ils servent des repas complets, équilibrés et adaptés aux étudiants( pour un
 |-
 | Occitanie || Toulouse || RU Toulouse || 8 avenue Jean Jaurès, 31000 Toulouse
 |}
-*Pour la liste complète des RU par région, consultez le site officiel du CROUS.*
+
 
 
 == Liens utiles ==
@@ -53,7 +59,7 @@ Ils servent des repas complets, équilibrés et adaptés aux étudiants( pour un
 * [https://www.messervices.etudiant.gouv.fr Dossier Social Étudiant (DSE) pour repas a 1 euros]  
 
 == Conseils pratiques ==
-* Pensez à avoir votre carte étudiante pour accéder au RU  
-* Vérifiez les horaires exacts sur le site du RU avant de vous déplacer  
-* Les RU proposent souvent des tickets repas ou forfaits pour plusieurs jours
+* N'ayez pas trop faim. 
+* Soyez patient dans la longue file d'attente.
+* Faites attention à ne pas dépasser les 6 points parce que les extras sont dignes de l'appel passé depuis l'étranger.
 
