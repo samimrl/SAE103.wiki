@@ -1,2 +1,59 @@
-= La cantine universitaire =
+= Restaurants Universitaires =
+
+== Informations générales ==
+Les Restaurants Universitaires (RU) sont gérés par le CROUS et offrent aux étudiants des repas à prix abordables.  
+Ils servent des repas complets, équilibrés et adaptés aux étudiants( pour une personne d'un mètre soixante et 50 kilos, sinon vous mourrez de faim.), avec différentes options : végétariennes, sandwiches, plats du jour, etc.
+https://tse1.mm.bing.net/th/id/OIP.7P7smTHbHZmvtiCRHldpNgHaE8?cb=12&pid=Api
+
+
+== Tarifs ==
+{| class="wikitable"
+! Type de repas !! Prix approximatif
+|-
+| Repas complet (entrée + plat + dessert) || 3,30 €
+|-
+| Repas complet (si vous êtes boursier) || 1,00 €
+|-
+| Entrée seule || 1,50 €
+|-
+| Plat seul || 2,50 €
+|-
+| Dessert seul || 1,00 €
+|-
+| Boisson || 0,80 €
+|}
+'''Remarque : souvent les RU utilisent un système de point comme ça vous ne savais pas combien vous allez payer'''
+
+== Horaires d’ouverture ==
+* Petit-déjeuner : 7h30 – 9h30 (dans certains RU)  
+* Déjeuner : 11h30 – 14h00  
+* Dîner : 18h00 – 20h00 (dans certains RU)  
+* Fermé les weekends et jours fériés selon les établissements
+
+
+== RU par région ==
+{| class="wikitable"
+! Région !! Ville principale !! Nom du RU !! Adresse
+|-
+| Île-de-France || Paris || RU Assas || 12 rue de l'Assas, 75006 Paris
+|-
+| Provence-Alpes-Côte d'Azur || Marseille || RU Saint-Charles || 15 boulevard Saint-Charles, 13001 Marseille
+|-
+| Auvergne-Rhône-Alpes || Lyon || RU Lyon 1 || 27 rue de l’Université, 69007 Lyon
+|-
+| Nouvelle-Aquitaine || Bordeaux || RU Talence || 5 rue des Écoles, 33400 Talence
+|-
+| Occitanie || Toulouse || RU Toulouse || 8 avenue Jean Jaurès, 31000 Toulouse
+|}
+*Pour la liste complète des RU par région, consultez le site officiel du CROUS.*
+
+
+== Liens utiles ==
+* [https://www.crous.fr/restaurants-universitaires Site officiel des RU]  
+* [https://www.messervices.etudiant.gouv.fr Dossier Social Étudiant (DSE) pour repas subventionnés]  
+
+== Conseils pratiques ==
+* Pensez à avoir votre carte étudiante pour accéder au RU  
+* Vérifiez les horaires exacts sur le site du RU avant de vous déplacer  
+* Les RU proposent souvent des tickets repas ou forfaits pour plusieurs jours
 
