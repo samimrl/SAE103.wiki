@@ -29,7 +29,7 @@ Une bourse d'études est une attribution d'argent à un [étudiant](https://fr.w
 ![Louis le Grand](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/BIS_00_00484_P025_0001.jpg/500px-BIS_00_00484_P025_0001.jpg)
 
 == Demande de Bourse sur DSE ==
-<img src="https://location-appartement-strasbourg.com/wp-content/uploads/2022/09/mes-services-etudiants.jpg" width="200" height="150" />
+[[Fichier:Mes-services-etudiants.jpg|200px|centré|Les services étudiants]]
 
 Pour demande votre bourse il suffit de se rendre sur <a href="https://messervices.etudiant.gouv.fr/">Mon dossier social étudiant</a> et compléter le dossier.
 
