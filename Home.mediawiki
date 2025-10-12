@@ -21,4 +21,6 @@ Sebri Tasnim
 | Wikipedia || https://fr.wikipedia.org/wiki/Logement_%C3%A9tudiant_en_France 
 |-
 | Site web de la BU des fenouillères || https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-fenouilleres
+|-
+| LaDepeche || https://www.ladepeche.fr/2019/03/30/fini-le-reglement-en-especes-au-crous-a-partir-de-lundi,8100527.php
 |}
