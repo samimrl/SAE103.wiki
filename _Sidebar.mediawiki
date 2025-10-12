@@ -1,6 +1,6 @@
 == 📖 Sommaire ==
 <ul>
-  <li><a href="https://github.com/samimrl/SAE103/wiki/PRESENTATION-GENERALE">Présentation Générale</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/Pr%C3%A9sentation-g%C3%A9n%C3%A9rale">Présentation Générale</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE">La Bourse</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/LES-LOGEMENTS">Les Logements</a></li>
   <li><a href="https://github.com/samimrl/SAE103/wiki/REPAS-AU-CROUS">Repas au Crous</a></li>
