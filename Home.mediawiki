@@ -22,5 +22,7 @@ Sebri Tasnim
 |-
 | Site web de la BU des fenouillères || https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-fenouilleres
 |-
+| etudiant.gouv.fr || https://www.etudiant.gouv.fr/fr/resultats-de-l-enquete-restauration-logement-des-crous-1102
+|-
 | LaDepeche || https://www.ladepeche.fr/2019/03/30/fini-le-reglement-en-especes-au-crous-a-partir-de-lundi,8100527.php
 |}
