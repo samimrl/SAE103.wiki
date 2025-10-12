@@ -9,6 +9,7 @@ Les étapes pour constituer le dossier social étudiant (DSE)<ref>https://www.le
 # Dès la réception par le Crous de l'inscription effectué par l'établissement, le paiement de la bourse s'effectuera.
 
 ==Izly==
+[[https://mon-espace.izly.fr/Content/img/logo_big.png|Logo Izly]]<br/>
 '''Izly''' est une solution de paiement pour les étudiants, utilisable dans les restaurants universitaires, laveries universitaires ou autres services proposés par le CROUS. Le paiement se fait via l'application ''Izly'' ou via la carte étudiant, reliée au compte ''Izly''. De nombreux moyens de rechargement du solde son mit à disposition des étudiants, parmi lesquels : 
 * Le rechargement par carte bancaire
 * Le rechargement par un tiers (par adresse e-mail)
