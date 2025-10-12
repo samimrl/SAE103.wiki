@@ -1,9 +1,9 @@
 == 📖 Sommaire ==
 <ul>
-  <li><a href="#presentation">🎓 Présentation</a></li>
-  <li><a href="#bourses">💰 Bourses</a></li>
-  <li><a href="#logement">🏠 Logement</a></li>
-  <li><a href="#ru">🍝 Restaurants Universitaires</a></li>
-  <li><a href="#contact">📞 Contact</a></li>
+  <li><a href="#presentation">Présentation Générale</a></li>
+  <li><a href="#bourses">La Bourse</a></li>
+  <li><a href="#logement">Les Logements</a></li>
+  <li><a href="#ru">Les Restaurants Universitaires</a></li>
+  <li><a href="#contact">Contact</a></li>
 </ul>
 </div>ENTS)
