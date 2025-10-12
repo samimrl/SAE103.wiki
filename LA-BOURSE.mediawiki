@@ -3,13 +3,12 @@ width:80%;margin:auto;background:#fffafc;">
 <tr>
   <td style="padding:10px;">
     <ul>
-      <li><a href="#presentation">Présentation générale</a>
+      <a>Table des matières</a>
         <ul>
-          <li><a href="#historique">Historique</a></li>
-          <li><a href="#organisation">Organisation</a></li>
+          <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE/_edit#les-d%C3%A9lais-en-g%C3%A9n%C3%A9ral">Les délais en général</a></li>
+          <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE/_edit#les-%C3%A9chelons-plus-vous-%C3%AAtes-grad%C3%A9s-plus-vous-gagnez">Les échelons</a></li>
           <li><a href="#etablissements">Les établissements</a></li>
         </ul>
-      </li>
     </ul>
   </td>
 </tr>
