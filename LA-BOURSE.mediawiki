@@ -7,7 +7,7 @@ width:80%;margin:auto;background:#fffafc;">
         <ul>
           <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE/_edit#les-d%C3%A9lais-en-g%C3%A9n%C3%A9ral">Les délais en général</a></li>
           <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE/_edit#les-%C3%A9chelons-plus-vous-%C3%AAtes-grad%C3%A9s-plus-vous-gagnez">Les échelons</a></li>
-          <li><a href="#etablissements">Les établissements</a></li>
+          <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE/_edit#demande-de-bourse-sur-dse">Demande de Bourse sur DSE</a></li>
         </ul>
     </ul>
   </td>
@@ -16,8 +16,9 @@ width:80%;margin:auto;background:#fffafc;">
 
 =Les délais en général=
 # Le parcours du combattant
-Un vrai mensonge: *"Les personnels des Crous sont pleinement mobilisés pour permettre aux étudiants de recevoir leur bourse"*
-L’horaire de fermeture de l'aide par téléphone ferme a 17h donc tout le monde est toujours en cours, impossible de les appelés. De plus si par chance vous arriver a appeler avant 17h trop tard ils sont déjà partis depuis 30 minutes. 
+Un vrai mensonge: ''"Les personnels des Crous sont pleinement mobilisés pour permettre aux étudiants de recevoir leur bourse"''
+
+L’horaire de fermeture de l'aide par téléphone ferme a 17h donc tout le monde est toujours en cours, impossible de les appelés. De plus si par chance vous arriver a appeler avant 17h trop tard ils sont déjà partis depuis 30 minutes. Pour finir essayé de les appeler le weekend et ils vous diront que tout les personnes au telephones sont occuper (il doit en avoir 5). 
 
 Un problème majeur des bourses du Crous concerne les délais de versement. Même une fois la demande acceptée, il peut s’écouler plusieurs semaines avant que l’étudiant reçoive l’argent. Pendant ce temps, il doit avancer les frais de logement, de nourriture ou de transport, ce qui peut être très compliqué, surtout pour ceux qui n’ont pas d’autres ressources. Pour expérience personnel , je n’ai reçu ma notification de bourse que cette semaine mais toujours pas l'aide qui vient avec.
 
@@ -28,7 +29,7 @@ Un problème majeur des bourses du Crous concerne les délais de versement. Mêm
 
 Le système des bourses pose un vrai problème d’équité. En effet, il fonctionne souvent avec des seuils stricts d’éligibilité : au-dessus d’un certain revenu, on perd tout droit à l’aide. Cela crée des situations absurdes où deux familles aux revenus presque identiques ne bénéficient pas du tout des mêmes aides.
 
-Par exemple, une famille dont le revenu annuel est légèrement inférieur au seuil va toucher une bourse, tandis qu’une autre, à peine 1 euros au-dessus, n’aura rien du tout. Pourtant, leur situation financière réelle est quasiment la même. Ce « tout ou rien » rend le système injuste, car ceux qui sont juste en dessous du seuil gagnent beaucoup, alors que ceux qui le dépassent de peu se retrouvent sans aucune aide et avec les mêmes dépenses à assumer.
+Par exemple, une famille dont le revenu annuel est légèrement inférieur au seuil va toucher une bourse, tandis qu’une autre,''' à peine 1 euros au-dessus''', n’aura rien du tout. Pourtant, leur situation financière réelle est quasiment la même. Ce « tout ou rien » rend le système injuste, car ceux qui sont juste en dessous du seuil gagnent beaucoup, alors que ceux qui le dépassent de peu se retrouvent sans aucune aide et avec les mêmes dépenses à assumer.
 
 == Demande de Bourse sur DSE ==
 [[https://tse4.mm.bing.net/th/id/OIP.Rkj8DrdB5vaIQ9oknWjW3QHaFP?cb=12&pid=Api/300px-Logo_Crous.svg.png|Logo du CROUS]]
