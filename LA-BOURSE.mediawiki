@@ -19,17 +19,19 @@ width:80%;margin:auto;background:#fffafc;">
 Un vrai mensonge: *"Les personnels des Crous sont pleinement mobilisés pour permettre aux étudiants de recevoir leur bourse"*
 L’horaire de fermeture de l'aide par téléphone ferme a 17h donc tout le monde est toujours en cours, impossible de les appelés. De plus si par chance vous arriver a appeler avant 17h trop tard ils sont déjà partis depuis 30 minutes. 
 
-Une bourse d'études est une attribution d'argent à un [étudiant](https://fr.wikipedia.org/wiki/%C3%89tudiant) en vue de lui permettre de poursuivre ses [études](https://fr.wikipedia.org/wiki/Enseignement) et d'obtenir une meilleure éducation. Les bourses d'études sont généralement accordées sous conditions de ressources ou de mérite. Dans les pays en développement, les bourses d'études sont principalement accordées au mérite. La Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes garantit l'égalité des chances à la bourse d'études pour les filles comme le [droit à l'éducation](https://fr.wikipedia.org/wiki/Droit_%C3%A0_l%27%C3%A9ducation).
+Un problème majeur des bourses du Crous concerne les délais de versement. Même une fois la demande acceptée, il peut s’écouler plusieurs semaines avant que l’étudiant reçoive l’argent. Pendant ce temps, il doit avancer les frais de logement, de nourriture ou de transport, ce qui peut être très compliqué, surtout pour ceux qui n’ont pas d’autres ressources. Pour expérience personnel , je n’ai reçu ma notification de bourse que cette semaine mais toujours pas l'aide qui vient avec.
+
 <img width="50" height="60" alt="image" src="https://github.com/user-attachments/assets/2399c4a8-542b-460a-8c11-51e57054697e" />
 
 == Les échelons, plus vous êtes gradés plus vous gagnez ==
-<img width="200" height="340" alt="image" src="https://github.com/user-attachments/assets/0fa9316c-5ade-4f9c-a8f0-60e7f09f0c85" />
+[[https://tse3.mm.bing.net/th/id/OIP.K6aaAHONofRpQCOIh0SihgHaFV?cb=12&pid=Api/300px-Logo_Crous.svg.png|Logo du CROUS]]
 
-![Tableau des échelons](https://storage.googleapis.com/wizbii-files/d540db0a-2334-4c92-9fad-4748faf201f1.png)
-![Louis le Grand](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/BIS_00_00484_P025_0001.jpg/500px-BIS_00_00484_P025_0001.jpg)
+Le système des bourses pose un vrai problème d’équité. En effet, il fonctionne souvent avec des seuils stricts d’éligibilité : au-dessus d’un certain revenu, on perd tout droit à l’aide. Cela crée des situations absurdes où deux familles aux revenus presque identiques ne bénéficient pas du tout des mêmes aides.
+
+Par exemple, une famille dont le revenu annuel est légèrement inférieur au seuil va toucher une bourse, tandis qu’une autre, à peine 1 euros au-dessus, n’aura rien du tout. Pourtant, leur situation financière réelle est quasiment la même. Ce « tout ou rien » rend le système injuste, car ceux qui sont juste en dessous du seuil gagnent beaucoup, alors que ceux qui le dépassent de peu se retrouvent sans aucune aide et avec les mêmes dépenses à assumer.
 
 == Demande de Bourse sur DSE ==
-[[Fichier:meservices.jpg|200px|centré|Les services étudiants]]
+[[https://tse4.mm.bing.net/th/id/OIP.Rkj8DrdB5vaIQ9oknWjW3QHaFP?cb=12&pid=Api/300px-Logo_Crous.svg.png|Logo du CROUS]]
 
-Pour demande votre bourse il suffit de se rendre sur <a href="https://messervices.etudiant.gouv.fr/">Mon dossier social étudiant</a> et compléter le dossier.
+Pour demande votre bourse il suffit de se rendre sur <a href="https://messervices.etudiant.gouv.fr/">Mes services étudiant</a>, après s’être connecter avec vos identifiants, vous serz rediriger vers <a href="https://dossier-social.etudiant.gouv.fr/bienvenue">Mon dossier social étudiant</a> pour compléter le dossier.
 
