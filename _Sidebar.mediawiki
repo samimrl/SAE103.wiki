@@ -1,9 +1,10 @@
 == 📖 Sommaire ==
 <ul>
-  <li><a href="#presentation">Présentation Générale</a></li>
-  <li><a href="#bourses">La Bourse</a></li>
-  <li><a href="#logement">Les Logements</a></li>
-  <li><a href="#ru">Les Restaurants Universitaires</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/PRESENTATION-GENERALE">Présentation Générale</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/LA-BOURSE">La Bourse</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/LES-LOGEMENTS">Les Logements</a></li>
+  <li><a href="https://github.com/samimrl/SAE103/wiki/REPAS-AU-CROUS">Les Restaurants Universitaires</a></li>
+  <li><a href="#contact">La Bibliothèque Universitaire</a></li>
   <li><a href="#contact">Contact</a></li>
 </ul>
 </div>
